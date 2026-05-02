@@ -1,4 +1,4 @@
-# 0dte-matador
+# 0dte Alpha Alert Extractor
 
 ## What it does
 
