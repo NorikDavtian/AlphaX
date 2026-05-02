@@ -1,0 +1,13 @@
+{
+  "name": "0dte-matador",
+  "version": "1.0.0",
+  "description": "Forward @_0DTE Twitter signals to Matador webhook",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node 0dte_matador.mjs",
+    "dry": "DRY_RUN=1 node 0dte_matador.mjs",
+    "check": "node --check 0dte_matador.mjs"
+  }
+}

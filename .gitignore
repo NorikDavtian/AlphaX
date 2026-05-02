@@ -1,0 +1,4 @@
+.env
+0dte_state.json
+node_modules/
+*.log

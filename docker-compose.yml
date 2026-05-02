@@ -1,0 +1,9 @@
+services:
+  matador:
+    build: .
+    container_name: 0dte-matador
+    restart: unless-stopped
+    init: true
+    env_file: .env
+    volumes:
+      - ./data:/data
